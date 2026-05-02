@@ -63,3 +63,21 @@ bash -x aws_resource_tracker.sh
 chmod 777 aws_resource_tracker.sh
 ./aws_resource_tracker.sh
 aws ec2 describe-instances
+ls
+chmod 777 aws_resource_tracker.sh
+./ aws_resource_tracker.sh
+./aws_resource_tracker.sh
+./aws_resource-tracker.sh | more
+./aws_resource_tracker.sh | more
+aws ec2 describe-instances --region ap-south-1
+aws ec2 describe-instances --region us east-1
+./aws_resource_tracker.sh | less
+aws ec2 describe-instances --region ap-south-1 | less
+~$ aws ec2 describe-instances --region ap-south-1 | less
+vim aws_resource_tracker.sh
+chmod 777  aws_resource_tracker.sh
+./ aws_resource_tracker.sh
+./aws_resource_tracker.sh
+vim aws_resource_tracker.sh
+chmod 777 aws_resource_tracker.sh
+./aws_resource_tracker.sh
